@@ -8,9 +8,10 @@ Custom integrations, dashboard cards and fixes for **[Home Assistant](https://ww
 |---|---|
 | **[ha-google-contacts](https://github.com/Schimmelreiter-HA/ha-google-contacts)** | Google Contacts (People API) as a Home Assistant integration |
 | **[ha-ecotracker](https://github.com/Schimmelreiter-HA/ha-ecotracker)** | everHome EcoTracker energy meter |
-| **[hass-poweroff](https://github.com/Schimmelreiter-HA/hass-poweroff)** | Shut down, restart, hibernate or lock Windows machines running Poweroff |
-| **[profile-gallery-card](https://github.com/Schimmelreiter-HA/profile-gallery-card)** | Lovelace card for profiles, contacts and events with images as list, grid or cards |
-| **[thermostat-program-card](https://github.com/Schimmelreiter-HA/thermostat-program-card)** | Weekly program for radiator thermostats (Zigbee2MQTT) |
+| **[ha-openwrt-ubus](https://github.com/Schimmelreiter-HA/ha-openwrt-ubus)** | OpenWrt routers and access points via ubus – a continuation of the no longer maintained [homeassistant-openwrt-ubus](https://github.com/FUjr/homeassistant-openwrt-ubus) |
+| **[ha-poweroff](https://github.com/Schimmelreiter-HA/ha-poweroff)** | Shut down, restart, hibernate or lock Windows machines running Poweroff |
+| **[ha-profile-gallery-card](https://github.com/Schimmelreiter-HA/ha-profile-gallery-card)** | Lovelace card for profiles, contacts and events with images as list, grid or cards |
+| **[ha-thermostat-program-card](https://github.com/Schimmelreiter-HA/ha-thermostat-program-card)** | Weekly program for radiator thermostats (Zigbee2MQTT) |
 
 ### Forks with my contributions
 
@@ -22,7 +23,6 @@ Custom integrations, dashboard cards and fixes for **[Home Assistant](https://ww
 | **[alexa_media_player](https://github.com/Schimmelreiter-HA/alexa_media_player)** | Amazon Alexa devices |
 | **[bosch-custom-component-ha-pro](https://github.com/Schimmelreiter-HA/bosch-custom-component-ha-pro)** | Bosch thermostats |
 | **[fglair_for_homeassistant](https://github.com/Schimmelreiter-HA/fglair_for_homeassistant)** | Fujitsu FGLair heat pumps |
-| **[homeassistant-openwrt-ubus](https://github.com/Schimmelreiter-HA/homeassistant-openwrt-ubus)** | OpenWrt routers and access points via ubus |
 | **[ha-amazon](https://github.com/Schimmelreiter-HA/ha-amazon)** | Amazon order parcels |
 | **[ha-gas-station-spain](https://github.com/Schimmelreiter-HA/ha-gas-station-spain)** · **[python-gas-station-spain](https://github.com/Schimmelreiter-HA/python-gas-station-spain)** | Fuel prices in Spain |
 | **[AirCon](https://github.com/Schimmelreiter-HA/AirCon)** | Air conditioners with HiSense modules |
